@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <!-- Replace with your Firebase web client ID from Firebase Console -->
+    <string name="default_web_client_id" translatable="false">264071391331-6hka3kn52jmm826emjbuf0i0orvf7v02.apps.googleusercontent.com</string>
+</resources>
